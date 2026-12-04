@@ -25,7 +25,7 @@ TEXTMEBOT_KEY  = "dp5fkDHL5Asj"                   # Your TextMeBot API key
 # --- 3. EMAIL (SMTP) NOTIFICATION CONFIGURATION ---
 RECEIVER_EMAIL = "Hussein.2210047@auib.edu.iq"    # Target email address for alerts & snapshots
 SENDER_EMAIL   = "hussinzawy@gmail.com"           # Sender Gmail address
-SENDER_APP_PWD = "ajqt gwuu qjdf avff"            # 16-character Gmail App Password
+SENDER_APP_PWD = "   "            # 16-character "Add Your Gmail App Password "
 
 SAVE_DIR = "Radar_Captures"
 os.makedirs(SAVE_DIR, exist_ok=True)
@@ -58,7 +58,7 @@ def capture_image():
 
 
 def send_whatsapp_textmebot(telemetry_text, timestamp_str):
-    """Send a silent background WhatsApp text alert via TextMeBot API."""
+    """Send a silent background WhatsApp alert via TextMeBot API."""
     try:
         msg = (
             f"🚨 *SECURITY RADAR ALERT* 🚨\n"
